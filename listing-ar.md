@@ -2,6 +2,8 @@
 
 **السعر:** 350 ج.م (Standard) · 750 ج.م (Full code) · الأسعار بالدولار حسب سعر الصرف وقت الشراء.
 
+**ديمو مباشر:** https://vizora-masar-demo.blogspot.com/ · **صفحة دورة:** https://vizora-masar-demo.blogspot.com/2026/12/blog-post.html · **عرض تصميمي:** https://volex960.github.io/blogger-courses/
+
 ## لماذا مَسار
 - واجهة عربية RTL من أول سطر، بلا قوالب أجنبية معكوسة.
 - تصميم مصمّم لمدونة دورات: بطاقة دورة، صفحة دورة بمنهج أسبوعي، تصنيفات، صفحة مدرب.
