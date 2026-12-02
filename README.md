@@ -7,7 +7,7 @@
 - **صفحة دورة داخل الديمو:** https://vizora-masar-demo.blogspot.com/2026/12/blog-post.html
 - **عرض تصميمي (GitHub Pages):** https://volex960.github.io/blogger-courses/
 - **الترخيص:** VIZORA Commercial License v1.0 — انظر `LICENSE.md`.
-- **الأسعار المخططة:** Standard 350 ج.م / 750 ج.م للنسخة الكاملة (Full code).
+- **السعر:** 350 ج.م — نسخة واحدة بترخيص مدونة واحدة. لا نسخة ثانية ولا اشتراط تحديثات أو دعم.
 
 ## ما داخل المستودع
 ```

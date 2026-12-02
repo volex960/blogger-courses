@@ -1,6 +1,6 @@
 # مَسار — قالب مدونة دورات عربية
 
-**السعر:** 350 ج.م (Standard) · 750 ج.م (Full code) · الأسعار بالدولار حسب سعر الصرف وقت الشراء.
+**السعر:** 350 ج.م · نسخة واحدة بنفس الترخيص · لا اشتراط تحديثات أو دعم · الأسعار بالدولار حسب سعر الصرف وقت الشراء.
 
 **ديمو مباشر:** https://vizora-masar-demo.blogspot.com/ · **صفحة دورة:** https://vizora-masar-demo.blogspot.com/2026/12/blog-post.html · **عرض تصميمي:** https://volex960.github.io/blogger-courses/
 
