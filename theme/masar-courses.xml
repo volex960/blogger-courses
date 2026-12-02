@@ -122,7 +122,7 @@ img{max-width:100%;display:block}
   <div class='wrap top__in'>
     <b:section class='brand' id='header' maxwidgets='1' showaddelement='no'>
       <b:widget id='Header1' locked='true' title='مَسار (رأس الصفحة)' type='Header' version='2' visible='true'>
-        <b:includable id='main'>
+        <b:includable id='main-m'>
           <a class='brand' expr:href='data:blog.homepageUrl'>
             <b:if cond='data:blog.pageType == &quot;index&quot;'>
               <data:title/>
@@ -136,7 +136,7 @@ img{max-width:100%;display:block}
     </b:section>
     <b:section class='nav' id='topnav' maxwidgets='1' showaddelement='no'>
       <b:widget id='LinkList1' locked='false' title='القائمة' type='LinkList' version='2' visible='true'>
-        <b:includable id='main'>
+        <b:includable id='main-m'>
           <nav class='nav'>
             <b:loop values='data:links' var='link'>
               <a expr:href='data:link.target'><data:link.name/></a>
@@ -176,9 +176,9 @@ img{max-width:100%;display:block}
   </div>
 </section>
 </b:if>
-<b:section id='main'>
+<b:section id='main-m'>
   <b:widget id='Blog1' locked='true' title='الدورات' type='Blog' version='2' visible='true'>
-    <b:includable id='main'>
+    <b:includable id='main-m'>
       <b:if cond='data:blog.pageType == &quot;item&quot;'>
         <b:loop values='data:posts' var='post'>
           <div class='wrap single'>
@@ -243,17 +243,17 @@ img{max-width:100%;display:block}
     </b:includable>
   </b:widget>
 </b:section>
-<b:section class='sidebar' id='sidebar' maxwidgets='4' showaddelement='yes'>
+<b:section class='sidebar' id='sidebar-m' maxwidgets='4' showaddelement='yes'>
   <b:widget id='HTML1' locked='false' title='سياسة الاسترداد' type='HTML' version='2' visible='true'>
     <b:widget-settings>
       <b:widget-setting name='content'>&lt;p&gt;استرداد كامل حتى بدء الأسبوع الأول. بعد ذلك يُنقل المقعد لدورة لاحقة مرة واحدة. (نص تجريبي داخل القالب)&lt;/p&gt;</b:widget-setting>
     </b:widget-settings>
-    <b:includable id='main'>
+    <b:includable id='main-m'>
       <div class='wrap'><div class='card'><h3><data:title/></h3><div class='widget-content'><data:content/></div></div></div>
     </b:includable>
   </b:widget>
   <b:widget id='PopularPosts1' locked='false' title='الأكثر مشاهدة' type='PopularPosts' version='2' visible='true'>
-    <b:includable id='main'>
+    <b:includable id='main-m'>
       <div class='wrap'><div class='card'><h3><data:title/></h3>
         <ul>
           <b:loop values='data:posts' var='post'>
@@ -276,19 +276,19 @@ img{max-width:100%;display:block}
 <footer class='foot'>
   <div class='wrap'>
     <div class='foot__grid'>
-      <b:section id='footer1' maxwidgets='1' showaddelement='no'>
+      <b:section id='footer1-m' maxwidgets='1' showaddelement='no'>
         <b:widget id='HTML2' locked='false' title='مَسار' type='HTML' version='2' visible='true'>
           <b:widget-settings>
             <b:widget-setting name='content'>&lt;p&gt;قالب منصة دورات عربية: درس، تمرين، مراجعة، مشروع. أربعة أسابيع لكل دورة.&lt;/p&gt;</b:widget-setting>
           </b:widget-settings>
-          <b:includable id='main'>
+          <b:includable id='main-m'>
             <div><h4><data:title/></h4><div class='widget-content'><data:content/></div></div>
           </b:includable>
         </b:widget>
       </b:section>
-      <b:section id='footer2' maxwidgets='1' showaddelement='no'>
+      <b:section id='footer2-m' maxwidgets='1' showaddelement='no'>
         <b:widget id='PageList1' locked='false' title='روابط' type='PageList' version='2' visible='true'>
-          <b:includable id='main'>
+          <b:includable id='main-m'>
             <div><h4><data:title/></h4>
               <ul>
                 <b:loop values='data:links' var='link'>
@@ -299,12 +299,12 @@ img{max-width:100%;display:block}
           </b:includable>
         </b:widget>
       </b:section>
-      <b:section id='footer3' maxwidgets='1' showaddelement='no'>
+      <b:section id='footer3-m' maxwidgets='1' showaddelement='no'>
         <b:widget id='HTML3' locked='false' title='معلومات' type='HTML' version='2' visible='true'>
           <b:widget-settings>
             <b:widget-setting name='content'>&lt;ul&gt;&lt;li&gt;الدفع عند تأكيد المقعد&lt;/li&gt;&lt;li&gt;استرداد قبل الأسبوع الأول&lt;/li&gt;&lt;li&gt;12 متدربًا كحد أقصى&lt;/li&gt;&lt;/ul&gt;</b:widget-setting>
           </b:widget-settings>
-          <b:includable id='main'>
+          <b:includable id='main-m'>
             <div><h4><data:title/></h4><div class='widget-content'><data:content/></div></div>
           </b:includable>
         </b:widget>
