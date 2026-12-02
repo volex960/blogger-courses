@@ -199,13 +199,13 @@ img{max-width:100%;display:block}
               <div class='card'>
                 <h3>تفاصيل الدورة</h3>
                 <ul>
-                  <li><span>المدة</span><b>6 أسابيع</b></li>
+                  <li><span>المدة</span><b>4 أسابيع</b></li>
                   <li><span>المستوى</span><b>مبتدئ</b></li>
                   <li><span>التمرين</span><b>أسبوعي</b></li>
                   <li><span>المراجعة</span><b>مكتوبة، فردية</b></li>
                 </ul>
               </div>
-              <a class='enroll' expr:href='data:blog.homepageUrl'>احجز مقعدك</a>
+              <a class='enroll' expr:href='data:blog.homepageUrl'>احجز مقعدك (ديمو)</a>
             </aside>
           </div>
         </b:loop>
